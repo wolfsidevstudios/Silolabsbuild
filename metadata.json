@@ -1,0 +1,5 @@
+{
+  "name": "Code Pilot AI",
+  "description": "An AI-powered application to help you manage and interact with your GitHub repositories. Connect your GitHub account to let the AI edit, create, and manage your code.",
+  "requestFramePermissions": []
+}
